@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Layu 吃喝限制器",
+  "short_name": "吃喝限制器",
+  "version": "1.2.0",
+  "description": "为 layu.love 单人战斗寻优增加咖啡/食物限制：禁用稀有吃喝并自动替换复测。",
+  "minimum_chrome_version": "111",
+  "homepage_url": "https://github.com/softsoftsoftsoft/layu-supply-limit",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://layu.love/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
